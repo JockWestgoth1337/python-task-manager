@@ -41,7 +41,7 @@ def main():
     tasks = []
     while True:
         show_menu()
-        choice = input("Выберите пункт: ").strip()
+        choice = input("Введите номер пункта меню: ").strip()
         if choice == "1":
             title = input("Название задачи: ")
             if add_task(tasks, title):
