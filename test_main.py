@@ -1,6 +1,6 @@
 ﻿import unittest
 
-from main import add_task, complete_task, format_tasks
+from main import add_task, complete_task, format_tasks, get_help_text
 
 
 class TaskManagerTests(unittest.TestCase):
@@ -36,6 +36,11 @@ class TaskManagerTests(unittest.TestCase):
         add_task(tasks, "Вторая")
         complete_task(tasks, 2)
         self.assertEqual(format_tasks(tasks), "1. [ ] Первая\n2. [x] Вторая")
+
+    def test_help_text(self):
+        text = get_help_text()
+        self.assertIn("Команды программы", text)
+        self.assertIn("0 - выйти из программы", text)
 
 
 if __name__ == "__main__":
