@@ -82,6 +82,7 @@ python -m unittest -v
 - [Руководство пользователя](docs/USER_GUIDE.md)
 - [Тестирование](docs/TESTING.md)
 - [Вопросы и ответы (FAQ)](docs/FAQ.md)
+- [Wiki проекта](https://github.com/JockWestgoth1337/python-task-manager/wiki)
 - [Примеры Markdown](docs/MARKDOWN_EXAMPLES.md)
 - [История изменений](CHANGELOG.md)
 
