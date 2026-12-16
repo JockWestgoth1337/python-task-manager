@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Безопасный вывод пользовательского текста</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 16px; }
+    input { padding: 8px; width: 60%; font-size: 16px; }
+    button { padding: 8px 16px; font-size: 16px; cursor: pointer; }
+    #output { margin-top: 16px; padding: 12px; background: #f3f3f3; border-radius: 6px; min-height: 24px; }
+  </style>
+</head>
+<body>
+  <h1>Комментарий пользователя</h1>
+  <p>Введённый текст выводится как обычный текст, а не как разметка.</p>
+
+  <input id="comment" type="text" placeholder="Введите комментарий">
+  <button id="show">Показать</button>
+  <div id="output"></div>
+
+  <script>
+    document.getElementById("show").addEventListener("click", () => {
+      const value = document.getElementById("comment").value;
+      // Безопасно: textContent никогда не разбирает ввод как HTML.
+      // Небезопасно было бы: output.innerHTML = value;
+      document.getElementById("output").textContent = value;
+    });
+  </script>
+</body>
+</html>
